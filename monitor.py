@@ -181,11 +181,14 @@ def read_minutas() -> dict:
             proc_item = {
                 "num": it["num"],
                 "text": txt,
-                "retirado": bool(re.search(r"retirad[oa] de pauta", txt, re.I)),
+                # Ignora o histórico ("Decisões anteriores"), que cita retiradas passadas.
+                "retirado": bool(re.search(r"retirad[oa] de pauta",
+                                           re.split(r"Decis[õo]es anteriores", txt, flags=re.I)[0], re.I)),
                 "minuta_links": [
                     {"label": lbl, "url": abs_url(u)}
                     for lbl, u in it["links"]
-                    if re.search(r"minuta|\.pdf", lbl + u, re.I)
+                    # Só minutas (não votos, vídeos etc. citados no histórico)
+                    if re.search(r"minuta", lbl + u, re.I) and "/votos/" not in u
                 ],
             }
             break
