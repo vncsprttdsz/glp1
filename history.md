@@ -4,3 +4,4 @@
 - 09/12/2026 20:13 — processo apareceu na página de minutas (Reunião Ordinária Pública - ROP nº 23/2026, a ser realizada em 16/12/2026)
 - 09/12/2026 20:13 — página de minutas agora refere-se a: Reunião Ordinária Pública - ROP nº 23/2026, a ser realizada em 16/12/2026
 - 09/12/2026 20:13 — nova pauta: Pauta da 23ª Reunião Ordinária Pública, de 16 de dezembro de 2026 — processo PRESENTE
+- 12/12/2026 20:13 — pauta alterada: Pauta da 23ª Reunião Ordinária Pública, de 16 de dezembro de 2026 - Republicada — processo PRESENTE
