@@ -6,3 +6,4 @@
 - 09/12/2026 20:13 — nova pauta: Pauta da 23ª Reunião Ordinária Pública, de 16 de dezembro de 2026 — processo PRESENTE
 - 12/12/2026 20:13 — pauta alterada: Pauta da 23ª Reunião Ordinária Pública, de 16 de dezembro de 2026 - Republicada — processo PRESENTE
 - 14/12/2026 16:11 — minuta publicada: https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/agenda-regulatoria/minutas-previas/rop-2026/rop-23/minuta_item2-1_rop_23_2026_sei-25351-912958_2026-33.pdf/@@display-file/file
+- 14/12/2026 20:11 — pauta alterada: Pauta da 23ª Reunião Ordinária Pública, de 16 de dezembro de 2026 - Republicada — processo PRESENTE
